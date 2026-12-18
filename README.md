@@ -8,7 +8,7 @@ The project addresses a practical question: How can you buy a home, enjoy making
 
 The goal is not to build a comprehensive property investment or financial decision-support system. The property scenario simply provides a practical backdrop for demonstrating Python automation.
 
-The project demonstrates how Python can interact with desktop Excel workbooks to control the directly, transfer data between them and trigger Excel calculations. This approach can be used to automate a wide range of workflows in an office environment.
+The project demonstrates how Python can interact with desktop Excel workbooks to control them directly, transfer data between them and trigger Excel calculations. This approach can be used to automate a wide range of workflows in an office environment.
 
 ## How It Works
 
