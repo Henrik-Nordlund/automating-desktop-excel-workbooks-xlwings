@@ -4,11 +4,11 @@
 
 A Python automation project using **xlwings** to connect two Excel workbooks and calculate the minimum property sale price required to break even after purchase costs, renovation expenses, selling costs and estimated capital gains tax.
 
-The project addresses a practical question: How can you buy a home, enjoy making it your own through selected renovations, and avoid an unpleasant financial surprise when selling it?
+The project addresses a practical question: How can you buy a home, enjoy making it your own through selected renovations, and avoid a nasty financial surprise when the time to consider selling it has arrived?
 
 The goal is not to build a comprehensive property investment or financial decision-support system. The property scenario simply provides a practical backdrop for demonstrating Python automation.
 
-The project demonstrates how Python can interact directly with desktop Excel workbooks, transfer data between them and trigger Excel calculations. This approach can be used to automate a wide range of workflows in an office environment.
+The project demonstrates how Python can interact with desktop Excel workbooks to control the directly, transfer data between them and trigger Excel calculations. This approach can be used to automate a wide range of workflows in an office environment.
 
 ## How It Works
 
