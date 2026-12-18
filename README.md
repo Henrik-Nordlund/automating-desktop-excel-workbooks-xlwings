@@ -1,10 +1,10 @@
-# Excel Property Break-Even Calculator
+# Automating Desktop Excel Workbooks with xlwings
 
 ## Overview
 
 A Python automation project using **xlwings** to connect two Excel workbooks and calculate the minimum property sale price required to break even after purchase costs, renovation expenses, selling costs and estimated capital gains tax.
 
-The project demonstrates how Python can interact with desktop Excel, transfer data between workbooks and trigger Excel calculations.
+The project demonstrates how Python can interact with desktop Excel, transfer data between workbooks and trigger Excel calculations. It is a great way to automate workflows in any office environment.
 
 ## How It Works
 
