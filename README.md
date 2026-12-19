@@ -8,13 +8,13 @@ The project addresses a practical question: How can you buy a home, enjoy making
 
 The goal is not to create a comprehensive property investment model or financial decision-support tool. The property scenario simply provides a practical backdrop for demonstrating Python automation.
 
-The project demonstrates how Python can interact with desktop Excel workbooks to control them directly, transfer data between them and trigger Excel calculations. 
+The project demonstrates how Python can interact with desktop Excel workbooks, transfer data between them, trigger Excel calculations, retrieve results and save a separate output workbook.
 
 **This approach can be used to automate a wide range of workflows in an office environment.**
 
 ## How It Works
 
-The project consists of two Excel workbooks:
+The project consists of two Excel workbooks and a Python script.
 
 ### 1. Purchase Budget – Input Workbook
 
@@ -23,18 +23,20 @@ The user provides three inputs:
 | Input | Description |
 |---|---|
 | `buyer_name` | Name of the buyer |
-| `purchase_budget` | Available budget for the property purchase |
+| `purchase_budget` | Available funds for the property down payment |
 | `renovation_budget` | Available budget for renovations and improvements |
 
-Python reads these values from the input workbook using xlwings.
+The purchase budget represents the buyer's own funds, corresponding to 10% of the assumed property purchase price.
+
+Python reads these values from the input workbook using xlwings and validates the input before proceeding.
 
 ### 2. Property Calculator – Calculation Workbook
 
-Python transfers the input values to the calculation workbook.
+Python transfers the input values to the calculation workbook and adds the simulation date.
 
 The workbook uses predefined assumptions and Excel formulas to calculate:
 
-- Break-even sale price
+- Minimum break-even sale price
 - Estimated outstanding mortgage
 - Broker fee
 - Hemnet Premium fee
@@ -43,7 +45,23 @@ The workbook uses predefined assumptions and Excel formulas to calculate:
 - Mortgage repayment
 - Net proceeds before and after estimated capital gains tax
 
-The workbook also displays the buyer's name and the original budget figures.
+The workbook also displays the buyer's name, original budget figures and simulation date.
+
+### 3. Python Automation
+
+The Python script manages the workflow:
+
+1. Opens both Excel workbooks.
+2. Reads and validates the user inputs.
+3. Transfers the input values to the calculation workbook.
+4. Triggers Excel recalculation.
+5. Retrieves the calculated results.
+6. Saves the calculation workbook as a new, timestamped output file.
+7. Closes both workbooks.
+
+If input validation fails, the script raises an appropriate exception and closes both workbooks.
+
+The original calculation workbook is used as a template and is not overwritten.
 
 ## Model Assumptions
 
@@ -90,9 +108,37 @@ The model assumes that capital gains tax is 22% of a positive taxable gain.
 - Automating desktop Excel with Python
 - Reading and writing Excel workbooks
 - Transferring data between workbooks
-- Working with Excel formulas and calculations
-- Handling input values and calculation dependencies
-- Structuring a practical Python automation workflow
+- Triggering Excel calculations
+- Retrieving calculated values from Excel
+- Input validation and exception handling
+- Working with file paths and timestamped output files
+- Managing workbook lifecycles and resources
+
+## Running the Project
+
+### Requirements
+
+- Windows
+- An IDE (Visual Studio Code was used for this project)
+- Python
+- Microsoft Excel desktop application
+- xlwings
+
+Install xlwings:
+
+```bash
+pip install xlwings
+```
+
+Update the workbook paths in the Python script to match your local project directory.
+
+Run the script:
+
+```bash
+python calculate_minimum_selling_price.py
+```
+
+The calculated results are displayed in the terminal, and a new timestamped Excel workbook is saved in the project directory.
 
 ## Project Scope
 
