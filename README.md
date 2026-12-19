@@ -129,10 +129,9 @@ Install xlwings:
 ```bash
 pip install xlwings
 ```
+For your convenience I have imported the Path library so it uses the Python's pathlib library to locate the project files. However, please make sure all project files are placed in the same directory before running the script.
 
-Update the workbook paths in the Python script to match your local project directory.
-
-Run the script:
+Command to run the script:
 
 ```bash
 python calculate_minimum_selling_price.py
