@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# VS Code workspace settings
+.vscode/
+
+# Generated Excel result files
+Selling Price Calculation – Results_*.xlsx
